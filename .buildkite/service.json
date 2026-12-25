@@ -1,0 +1,5 @@
+{
+  "templates_commit": "b1dfdd088f878db5bd77c0d8f64b5ff7c715da4d",
+  "provider": "teamcity",
+  "templates_repository": "https://github.com/GurdipSCode/devops-buildkite-pipeline-templates.git"
+}
